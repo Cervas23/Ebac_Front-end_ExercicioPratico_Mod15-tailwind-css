@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet&Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-white text-gray-800">
+
+    <!--NAV-->
+    <header class="bg-gray-100 shadow">
+      <nav class="max-w-7xl mx-auto flex items-center justify-between p-4">
+        <a href="#">
+          <img src="Images/LogoCompleto.png" alt="Logo" class="w-[100px] h-[80px]" />
+        </a>
+        <!-- Botão Mobile -->
+        <button id="menuBtn" class="sm:hidden text-3xl">
+          ☰
+        </button>
+        <ul id="menu"
+          class="hidden sm:flex flex-col sm:flex-row gap-6 text-center font-medium">
+          <li><a class="hover:text-blue-600" href="#">Hero</a></li>
+          <li><a class="hover:text-blue-600" href="#">Produtos</a></li>
+          <li><a class="hover:text-blue-600" href="#">Depoimentos</a></li>
+          <li><a class="hover:text-blue-600" href="#">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!--HERO-->
+      <section class="py-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-12 items-center text-center gap-6 px-4">
+          <div class="hidden md:block col-span-1"></div>
+          <div class="col-span-12 md:col-span-4">
+            <h2 class="text-2xl font-bold">
+              Tudo que seu pet precisa, desde o seu cachorrinho até o seu dragãozinho.
+            </h2>
+          </div>
+          <div class="col-span-12 md:col-span-6 flex justify-center">
+            <img src="Images/logosimples.png" alt="Logo Reduzido" class="w-1/2" />
+          </div>
+          <div class="hidden md:block col-span-1"></div>
+        </div>
+      </section>
+
+      <!--SERVIÇOS-->
+      <section class="py-16">
+        <h2 class="text-3xl font-bold text-center mb-10">
+          Nossos produtos!
+        </h2>
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8 px-4">
+          <div class="bg-white shadow rounded-lg p-4 text-center">
+            <img src="/Images/racaoPremium.png" class="rounded mb-4 mx-auto w-full max-w-60" />
+            <h3 class="text-xl font-semibold mb-2">Ração Premium Natural</h3>
+            <p class="mb-4">
+              Alimentação saudável e equilibrada para cães e gatos.
+            </p>
+            <a href="#" class="inline-block bg-blue-600 text-white px-4 py-2 rounded">
+              Compre aqui!
+            </a>
+          </div>
+          <div class="bg-white shadow rounded-lg p-4 text-center">
+            <img src="/Images/coleira.png" class="rounded mb-4 mx-auto w-full max-w-60" />
+            <h3 class="text-xl font-semibold mb-2">Coleiras e Peitorais</h3>
+            <p class="mb-4">
+              Conforto, segurança e estilo para os passeios.
+            </p>
+            <a href="#" class="inline-block bg-blue-600 text-white px-4 py-2 rounded">
+              Compre aqui!
+            </a>
+          </div>
+          <div class="bg-white shadow rounded-lg p-4 text-center">
+            <img src="/Images/brinquedos.jpg" class="rounded mb-4 mx-auto w-full max-w-60" />
+            <h3 class="text-xl font-semibold mb-2">Brinquedos Interativos</h3>
+            <p class="mb-4">
+              Diversão que estimula e reduz o estresse dos pets.
+            </p>
+            <a href="#" class="inline-block bg-blue-600 text-white px-4 py-2 rounded">
+              Compre aqui!
+            </a>
+          </div>
+          <div class="bg-white shadow rounded-lg p-4 text-center">
+            <img src="/Images/belezapet.png" class="rounded mb-4 mx-auto w-full max-w-60" />
+            <h3 class="text-xl font-semibold mb-2">Higiene e Beleza Pet</h3>
+            <p class="mb-4">
+              Produtos suaves para limpeza e cuidado diário.
+            </p>
+            <a href="#" class="inline-block bg-blue-600 text-white px-4 py-2 rounded">
+              Compre aqui!
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!--DEPOIMENTOS-->
+      <section class="py-16">
+        <h2 class="text-3xl font-bold text-center mb-10">Depoimentos</h2>
+        <div class="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-6 px-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory">
+          <div class="snap-center min-w-[18rem] bg-white shadow rounded p-4">
+            <h4 class="font-bold">Mariana Souza</h4>
+            <span class="text-sm text-gray-500">★★★★★</span>
+            <p class="mt-2">
+              “A Pet&Style tem produtos lindos e de ótima qualidade. Meu pet ama!”
+            </p>
+          </div>
+          <div class="snap-center min-w-[18rem] bg-white shadow rounded p-4">
+            <h4 class="font-bold">Carlos Henrique</h4>
+            <span class="text-sm text-gray-500">★★★★★</span>
+            <p class="mt-2">
+              “Atendimento excelente e muita variedade. Sempre encontro tudo o que preciso.”
+            </p>
+          </div>
+          <div class="snap-center min-w-[18rem] bg-white shadow rounded p-4">
+            <h4 class="font-bold">Fernanda Lima</h4>
+            <span class="text-sm text-gray-500">★★★★☆</span>
+            <p class="mt-2">
+              “Loja organizada, preços justos e um cuidado especial com os pets.”
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--FOOTER-->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 px-4 items-center">
+        <div class="text-center">
+          <h2 class="text-2xl font-bold mb-4">Venha nos conhecer!</h2>
+          <p>📞 (11) 99999-9999</p>
+          <p>📍 São Paulo, SP</p>
+          <p>📧 Pet&Style@pet.com</p>
+        </div>
+        <form class="flex flex-col gap-4">
+          <input class="rounded p-2 text-black" placeholder="Seu Nome" />
+          <input class="rounded p-2 text-black" placeholder="Seu Email" />
+          <textarea rows="4" class="rounded p-2 text-black" placeholder="Sua Mensagem"></textarea>
+          <button class="bg-white text-black font-semibold py-2 rounded">
+            Enviar!
+          </button>
+        </form>
+      </div>
+    </footer>
+
+    <!--JS MENU MOBILE-->
+    <script>
+      const btn = document.getElementById('menuBtn');
+      const menu = document.getElementById('menu');
+
+      btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+      });
+    </script>
+  </body>
+</html>
+ 
